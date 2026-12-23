@@ -1,0 +1,6 @@
+unit,p90_forecast_census,peak_forecast_census,planning_demand,staffed_beds,licensed_beds,surge_beds
+ICU,25.686,26.144,25.686,22,24,2
+MedSurg,87.376,89.074,87.376,76,84,8
+Stepdown,26.368,27.608,26.368,28,30,3
+Surgical,33.325,33.791,33.325,32,36,3
+Telemetry,49.06,50.25,49.06,44,48,4

@@ -1,0 +1,6 @@
+unit,baseline_staffed_beds,optimized_staffed_beds,surge_beds_open,overtime_hours,uncovered_peak,planning_demand,licensed_beds,staffed_delta,status,feasible
+ICU,22,24,2,32.23,0.0,25.686,24,2,Optimal,True
+MedSurg,76,84,2,45.28,0.0,87.376,84,8,Optimal,True
+Stepdown,28,28,0,0.0,0.0,26.368,30,0,Optimal,True
+Surgical,32,33,0,0.0,0.0,33.325,36,1,Optimal,True
+Telemetry,44,48,1,18.36,0.0,49.06,48,4,Optimal,True

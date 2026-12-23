@@ -1,0 +1,287 @@
+{
+  "seed": 42,
+  "n_encounters": 17795,
+  "n_completed_encounters": 17619,
+  "n_daily_rows": 2745,
+  "n_units": 5,
+  "mean_los_days": 5.22,
+  "mean_occupancy_staffed": 0.8259,
+  "delayed_discharge_share": 0.1908,
+  "holdout_days": 90,
+  "los_cutoff": "2025-10-02",
+  "occ_cutoff": "2025-10-03",
+  "los_models": {
+    "gradient_boosting": {
+      "mae": 1.6412,
+      "rmse": 2.121,
+      "mape": 39.7025,
+      "r2": 0.1767
+    },
+    "mean_baseline": {
+      "mae": 1.8011,
+      "rmse": 2.3385,
+      "mape": 45.7744,
+      "r2": -0.0008
+    },
+    "random_forest": {
+      "mae": 1.6555,
+      "rmse": 2.1527,
+      "mape": 39.883,
+      "r2": 0.1519
+    },
+    "ridge": {
+      "mae": 1.6437,
+      "rmse": 2.1154,
+      "mape": 39.6748,
+      "r2": 0.181
+    }
+  },
+  "best_los_model": "gradient_boosting",
+  "occupancy_models": {
+    "gradient_boosting": {
+      "mae": 2.5482,
+      "rmse": 3.2715,
+      "mape": 8.672,
+      "r2": 0.9654
+    },
+    "persist_lag1": {
+      "mae": 2.8444,
+      "rmse": 3.881,
+      "mape": 9.6774,
+      "r2": 0.9512
+    },
+    "random_forest": {
+      "mae": 2.5619,
+      "rmse": 3.3088,
+      "mape": 8.8169,
+      "r2": 0.9646
+    },
+    "ridge": {
+      "mae": 2.715,
+      "rmse": 3.4629,
+      "mape": 9.4384,
+      "r2": 0.9612
+    },
+    "seasonal_naive": {
+      "mae": 6.1444,
+      "rmse": 7.7475,
+      "mape": 21.1564,
+      "r2": 0.8057
+    }
+  },
+  "best_occupancy_model": "gradient_boosting",
+  "bottleneck_unit": "ICU",
+  "bottlenecks": [
+    {
+      "unit": "ICU",
+      "staffed_beds": 22,
+      "licensed_beds": 24,
+      "mean_occupancy": 0.8587,
+      "p90_occupancy": 1.1364,
+      "share_days_over_95": 0.3953,
+      "share_days_over_100": 0.2477,
+      "mean_overflow_beds": 0.692,
+      "boarding_hours": 2236.8,
+      "boarding_cost": 223680.0,
+      "overflow_cost": 360640.0,
+      "overtime_cost": 411372.0,
+      "congestion_cost": 995692.0,
+      "flu_mean_occupancy": 0.9977,
+      "nonflu_mean_occupancy": 0.8193,
+      "bottleneck_score": 0.7994
+    },
+    {
+      "unit": "Telemetry",
+      "staffed_beds": 44,
+      "licensed_beds": 48,
+      "mean_occupancy": 0.8544,
+      "p90_occupancy": 1.0682,
+      "share_days_over_95": 0.2842,
+      "share_days_over_100": 0.1949,
+      "mean_overflow_beds": 0.809,
+      "boarding_hours": 2296.8,
+      "boarding_cost": 164604.0,
+      "overflow_cost": 359980.0,
+      "overtime_cost": 326592.0,
+      "congestion_cost": 851176.0,
+      "flu_mean_occupancy": 1.0481,
+      "nonflu_mean_occupancy": 0.7997,
+      "bottleneck_score": 0.6882
+    },
+    {
+      "unit": "Stepdown",
+      "staffed_beds": 28,
+      "licensed_beds": 30,
+      "mean_occupancy": 0.8502,
+      "p90_occupancy": 1.0714,
+      "share_days_over_95": 0.3042,
+      "share_days_over_100": 0.1676,
+      "mean_overflow_beds": 0.534,
+      "boarding_hours": 1636.8,
+      "boarding_cost": 126170.0,
+      "overflow_cost": 246820.0,
+      "overtime_cost": 341088.0,
+      "congestion_cost": 714078.0,
+      "flu_mean_occupancy": 0.9135,
+      "nonflu_mean_occupancy": 0.8324,
+      "bottleneck_score": 0.6299
+    },
+    {
+      "unit": "MedSurg",
+      "staffed_beds": 76,
+      "licensed_beds": 84,
+      "mean_occupancy": 0.8488,
+      "p90_occupancy": 1.0526,
+      "share_days_over_95": 0.2259,
+      "share_days_over_100": 0.1439,
+      "mean_overflow_beds": 1.027,
+      "boarding_hours": 739.2,
+      "boarding_cost": 49280.0,
+      "overflow_cost": 417360.0,
+      "overtime_cost": 368057.51,
+      "congestion_cost": 834697.51,
+      "flu_mean_occupancy": 1.0044,
+      "nonflu_mean_occupancy": 0.8048,
+      "bottleneck_score": 0.5653
+    },
+    {
+      "unit": "Surgical",
+      "staffed_beds": 32,
+      "licensed_beds": 36,
+      "mean_occupancy": 0.7172,
+      "p90_occupancy": 0.9375,
+      "share_days_over_95": 0.0874,
+      "share_days_over_100": 0.0565,
+      "mean_overflow_beds": 0.188,
+      "boarding_hours": 316.8,
+      "boarding_cost": 22176.0,
+      "overflow_cost": 80340.0,
+      "overtime_cost": 65844.0,
+      "congestion_cost": 168360.0,
+      "flu_mean_occupancy": 0.7931,
+      "nonflu_mean_occupancy": 0.6958,
+      "bottleneck_score": 0.3265
+    }
+  ],
+  "statistics": {
+    "weekend_discharge": {
+      "weekday_mean_discharges": 7.369,
+      "weekend_mean_discharges": 4.023,
+      "discharge_gap": 3.346,
+      "mannwhitney_u": 1086002.5,
+      "pvalue": 4.395853590503143e-66,
+      "weekend_discharge_rate_ratio": 0.5459
+    },
+    "flu_occupancy": {
+      "flu_mean_occupancy": 0.9514,
+      "nonflu_mean_occupancy": 0.7904,
+      "occupancy_lift": 0.161,
+      "mannwhitney_u": 972061.5,
+      "pvalue": 1.052911651935126e-79
+    },
+    "delay_los": {
+      "delayed_mean_los": 6.785,
+      "ontime_mean_los": 4.852,
+      "los_gap_days": 1.933,
+      "delay_share": 0.1908,
+      "total_delay_bed_days": 6195.9,
+      "mannwhitney_u": 34970155.0,
+      "pvalue": 0.0
+    },
+    "weekend_census": {
+      "sunday_mean_occupancy": 0.866,
+      "tuesday_mean_occupancy": 0.7826,
+      "sunday_occupancy_lift": 0.0834,
+      "sunday_mean_boarding_hours": 5.711,
+      "tuesday_mean_boarding_hours": 1.337
+    },
+    "delay_boarding_corr": -0.0018
+  },
+  "boarding": {
+    "boarding_cost_total": 585910.0,
+    "overflow_cost_total": 1465140.0,
+    "overtime_cost_total": 1512953.51,
+    "congestion_cost_total": 3564003.51,
+    "boarding_hours_total": 7226.4,
+    "peak_month_boarding_cost": 137236.0,
+    "peak_month": "2025-02",
+    "n_days": 549
+  },
+  "optimization": {
+    "objective_cost": 20062.81,
+    "optimized_flex_bed_cost": 4650.0,
+    "optimized_surge_cost": 4260.0,
+    "optimized_overtime_cost": 9472.83,
+    "optimized_boarding_cost": 0.0,
+    "optimized_weekend_team_cost": 1680.0,
+    "optimized_daily_plan_cost": 20062.83,
+    "total_uncovered_peak": 0.0,
+    "total_staffed_delta": 15,
+    "total_surge_open": 5,
+    "total_overtime_hours": 95.87,
+    "solver_status": "Optimal",
+    "feasible": true,
+    "planning_days": 14,
+    "weekend_teams": 2,
+    "baseline_boarding_beds": 0.0,
+    "baseline_overflow_beds": 21.447,
+    "baseline_boarding_cost": 0.0,
+    "baseline_overflow_cost": 17213.22,
+    "baseline_overtime_cost": 9472.81,
+    "baseline_overtime_hours": 95.87,
+    "baseline_incremental_cost": 26686.03,
+    "baseline_daily_staffing_cost": 88032.0,
+    "baseline_window_cost": 26686.03,
+    "optimized_window_cost": 20062.83,
+    "window_cost_reduction": 6623.2,
+    "window_cost_reduction_pct": 0.2482,
+    "boarding_beds_avoided": 0.0
+  },
+  "planning_demand": [
+    {
+      "unit": "ICU",
+      "p90_forecast_census": 25.686,
+      "peak_forecast_census": 26.144,
+      "planning_demand": 25.686,
+      "staffed_beds": 22,
+      "licensed_beds": 24,
+      "surge_beds": 2
+    },
+    {
+      "unit": "MedSurg",
+      "p90_forecast_census": 87.376,
+      "peak_forecast_census": 89.074,
+      "planning_demand": 87.376,
+      "staffed_beds": 76,
+      "licensed_beds": 84,
+      "surge_beds": 8
+    },
+    {
+      "unit": "Stepdown",
+      "p90_forecast_census": 26.368,
+      "peak_forecast_census": 27.608,
+      "planning_demand": 26.368,
+      "staffed_beds": 28,
+      "licensed_beds": 30,
+      "surge_beds": 3
+    },
+    {
+      "unit": "Surgical",
+      "p90_forecast_census": 33.325,
+      "peak_forecast_census": 33.791,
+      "planning_demand": 33.325,
+      "staffed_beds": 32,
+      "licensed_beds": 36,
+      "surge_beds": 3
+    },
+    {
+      "unit": "Telemetry",
+      "p90_forecast_census": 49.06,
+      "peak_forecast_census": 50.25,
+      "planning_demand": 49.06,
+      "staffed_beds": 44,
+      "licensed_beds": 48,
+      "surge_beds": 4
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "bullets": [
+    "Forecasted daily unit occupancy across 17795 synthetic encounters, reaching holdout MAE 2.55 beds and R2 0.965.",
+    "Built a gradient boosting occupancy forecast that beat seasonal naive MAE of 6.14 beds on a 90 day holdout.",
+    "Quantified 585910 dollars of boarding cost and named ICU as the bottleneck unit at 85.9 percent occupancy.",
+    "Optimized bed and staffing capacity with a PuLP linear program, cutting planning window cost by 24.8 percent.",
+    "Showed delayed discharges add 1.93 LOS days and 6196 bed days, then delivered a 90 day operations roadmap."
+  ],
+  "char_counts": [
+    111,
+    107,
+    106,
+    109,
+    106
+  ]
+}
